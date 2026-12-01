@@ -32,6 +32,7 @@ a = Analysis(
             "scipy",
             "vtk",
             "array-api-compat",
+            "array_api_compat.numpy.fft",
             "xarray",
         ],
         hookspath=[],
