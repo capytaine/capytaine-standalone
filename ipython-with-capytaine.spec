@@ -31,6 +31,7 @@ a = Analysis(
             "pandas",
             "scipy",
             "vtk",
+            "array-api-compat",
             "xarray",
         ],
         hookspath=[],
